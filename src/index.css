@@ -1,0 +1,51 @@
+:root {
+  --paper: #d5e4f2;
+  --card: #fbf7f1;
+  --ink: #1d1914;
+  --muted: #6d655c;
+  --line: #e3d9cc;
+  --accent: #b84a22;
+  --accent-deep: #8d3516;
+  --done: #5f6f55;
+  --shadow: 0 18px 40px rgba(60, 40, 20, 0.08);
+  --radius: 18px;
+  font: 18px/1.45 "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 500px at 10% -10%, #f4f9fd 0%, transparent 55%),
+    radial-gradient(900px 480px at 110% 0%, #b9d0e6 0%, transparent 50%),
+    var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
